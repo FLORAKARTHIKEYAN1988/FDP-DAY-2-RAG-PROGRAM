@@ -1,0 +1,5 @@
+hf_models_session2/
+__pycache__/
+*.pyc
+.venv/
+.env
